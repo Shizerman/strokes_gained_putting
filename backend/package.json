@@ -1,0 +1,24 @@
+{
+  "name": "putting-tracker-backend",
+  "version": "1.0.0",
+  "description": "Backend API for putting tracker",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js",
+    "init-db": "node src/db/init.js"
+  },
+  "keywords": [
+    "golf",
+    "putting",
+    "api"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "better-sqlite3": "^11.5.0"
+  }
+}

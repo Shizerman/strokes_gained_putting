@@ -1,0 +1,94 @@
+.analytics {
+  max-width: 1200px;
+}
+
+.time-filter select {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.chart-subtitle {
+  color: var(--text-light);
+  margin-top: -0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.weakness-alert {
+  background-color: #fff3e0;
+  border-left: 4px solid var(--warning-color);
+  margin-bottom: 2rem;
+}
+
+.weakness-alert h3 {
+  color: var(--warning-color);
+  margin-bottom: 0.5rem;
+}
+
+.weakness-alert ul {
+  margin-top: 1rem;
+  padding-left: 1.5rem;
+}
+
+.weakness-alert li {
+  margin-bottom: 0.5rem;
+  color: var(--text-color);
+}
+
+.distance-table table,
+.course-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+}
+
+.distance-table th,
+.course-table th {
+  text-align: left;
+  padding: 0.75rem;
+  border-bottom: 2px solid var(--border-color);
+  font-weight: 600;
+  background-color: var(--bg-color);
+}
+
+.distance-table td,
+.course-table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.distance-table tr.good {
+  background-color: rgba(76, 175, 80, 0.05);
+}
+
+.distance-table tr.poor {
+  background-color: rgba(244, 67, 54, 0.05);
+}
+
+.chart-container {
+  margin-top: 1rem;
+  padding: 1rem 0;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 2rem;
+  color: var(--text-light);
+  font-style: italic;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .distance-table table,
+  .course-table table {
+    font-size: 0.9rem;
+  }
+  
+  .distance-table th,
+  .distance-table td,
+  .course-table th,
+  .course-table td {
+    padding: 0.5rem;
+  }
+}
